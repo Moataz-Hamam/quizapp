@@ -1,0 +1,6 @@
+question,optionA,optionB,optionC,optionD,correctAnswer
+Welcher Befehl erstellt einen neuen Branch und wechselt hinein?,git branch,git checkout -b,git merge,git init,B
+Welche Annotation läuft vor jedem JUnit-5-Test?,@Before,@BeforeAll,@BeforeEach,@Test,C
+Was passiert wenn zwei Branches dieselbe Zeile ändern?,Fast-Forward,Merge-Konflikt,Nichts,Git löscht beide,B
+Welcher Commit-Typ passt zu einer README-Änderung?,feat,fix,test,docs,D
+Welche Datei legt fest was Git ignoriert?,.gitignore,pom.xml,README.md,MANIFEST.MF,A
