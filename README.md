@@ -1,4 +1,4 @@
-# Quiz App for CM
+# KM Quiz
 
 A small console app to test your knowledge about **Configuration Management**.
 
