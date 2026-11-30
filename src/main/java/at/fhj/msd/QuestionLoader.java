@@ -10,6 +10,13 @@ import java.util.List;
 
 public class QuestionLoader {
 
+    /**
+     * Loads all quiz questions from the file questions.csv.
+     * The header line and invalid lines are skipped.
+     *
+     * @return a list of all valid questions
+     * @throws IOException if questions.csv is not found
+     */
     public List<Question> loadQuestions() throws IOException {
         List<Question> questions = new ArrayList<>();
 

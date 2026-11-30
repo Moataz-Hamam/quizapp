@@ -1,4 +1,4 @@
-# KM Quiz
+# Quiz App for CM
 
 A small console app to test your knowledge about **Configuration Management**.
 
@@ -27,12 +27,32 @@ java -jar target/quizapp-1.0-SNAPSHOT.jar
 + Type your answer, e.g. `A`.
 + Press enter.
 
+## Testing
+
+Run all unit tests:
+
+```
+mvn test
+```
+
+Expected output: all tests pass, e.g.
+
+```
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0
+```
+
 ## Project Structure
 
 + `pom.xml`: Maven configuration
 + `src/main/java/at/fhj/msd/`: source code
 + `src/main/resources/questions.csv`: quiz questions
 + `src/test/java/at/fhj/msd/`: unit tests
++ `docs/`: further documentation
+
+## Documentation
+
+- [How to add new questions](docs/usage.md)
+- [Architecture and design decisions](docs/architecture.md)
 
 ## Authors
 
