@@ -42,7 +42,13 @@ public class Question {
         return correctAnswer;
     }
 
-    public boolean checkAnswer(String userAnswer) {
-        return (userAnswer.toUpperCase().trim().equals(correctAnswer));
+    /**
+     * Checks if the given answer is correct.
+     * Upper/lower case and spaces before or after the answer are ignored.
+     *
+     * @param userAnswer the answer typed by the user, e.g. "b"
+     * @return true if the answer is correct, false otherwise
+     */
+    public boolean checkAnswer(String userAnswer) {return (userAnswer.toUpperCase().trim().equals(correctAnswer));
     }
 }
